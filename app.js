@@ -1,3 +1,4 @@
 const test = () =>{
-    console.log("haell my name aryan");
+    console.log("haell my name is aryan");
 };
+let = obj 
